@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EIRA - Collection de produits de qualité avec des couleurs disponibles">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="aos/aos.css" rel="stylesheet">
+    <title>EIRA - Collection Premium</title>
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo" data-aos="zoom-in-up" data-aos-duration="1000">
+                    <div class="logo-img-wrapper">
+                        <img src="eara.JPG" alt="EIRA Logo" class="logo-img">
+                    </div>
+            <span class="logo-text">EIRA</span>
+        </div>
+
+                <div class="nav-menu" data-aos="zoom-in-up" data-aos-duration="1000">
+                    <a href="#home" class="nav-link active">Accueil</a>
+                    <a href="#products" class="nav-link">Produits</a>
+
+                    <a href="#order" class="nav-link">Commander</a>
+                </div>
+
+                <div class="cart-container" data-aos="zoom-in-up" data-aos-duration="1000">
+                    <button class="cart-btn" id="cartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title" data-aos="zoom-in-up" data-aos-duration="1000">Collection EIRA</h1>
+                <p class="hero-subtitle" data-aos="zoom-in-up" data-aos-duration="1000">Découvrez nos produits premium avec une palette de couleurs exceptionnelle</p>
+                <button class="cta-btn" id="exploreBtn">
+                    <span>Explorer la collection</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"  data-aos="zoom-in-up" data-aos-duration="1000">Couleurs Disponibles</h2>
+                    <p class="section-subtitle" data-aos="zoom-in-up" data-aos-duration="1000">Choisissez parmi notre gamme de couleurs exclusives</p>
+                </div>
+
+                <div class="products-grid">
+                    <div class="color-options" data-aos="fade-right" data-aos-duration="1500">
+                        <div class="color-item" data-color="color1">
+                            <div class="color-preview">
+                                <img src="PRODUIT.jpg" alt="Couleur 1" class="color-img">
+                                <div class="color-overlay">
+                                    <button class="select-btn" data-color="color1">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <span class="color-name" >Couleur Classique</span>
+                        </div>
+
+                        <div class="color-item" data-color="color2">
+                            <div class="color-preview">
+                                <img src="PRODUIT2.jpg" alt="Couleur 2" class="color-img">
+                                <div class="color-overlay">
+                                    <button class="select-btn" data-color="color2">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <span class="color-name">Couleur Premium</span>
+                        </div>
+
+                        <div class="color-item" data-color="color3">
+                            <div class="color-preview">
+                                <img src="PRODUIT3.jpg" alt="Couleur 3" class="color-img">
+                                <div class="color-overlay">
+                                    <button class="select-btn" data-color="color3">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <span class="color-name">Couleur Exclusive</span>
+                        </div>
+                    </div>
+
+                    <div class="main-product" data-aos="fade-left" data-aos-duration="1500">
+                        <div class="product-display">
+                            <img src="PRODUIT3.jpg" alt="Produit Principal" class="main-product-img"
+                                id="mainProductImg">
+                            <div class="product-info">
+                                <h3 class="product-title">CARDIGAN</h3>
+                                <p class="product-description">Un produit de qualité exceptionnelle avec un design
+                                    moderne et élégant.</p>
+                                <div class="product-price">
+                                    <span class="price">3200 DA</span>
+                                    <span class="old-price">4000 DA</span>
+                                </div>
+                                <button class="add-to-cart-btn" id="addToCartBtn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <span>Ajouter au panier</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Section -->
+        <section class="order-section" id="order" data-aos="zoom-in-up" data-aos-duration="1000">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-aos="fade-left" data-aos-duration="1500">Passer Commande</h2>
+                    <p class="section-subtitle" data-aos="fade-right" data-aos-duration="1500">Remplissez le formulaire pour finaliser votre commande</p>
+                </div>
+
+                <div class="order-content">
+                    <div class="order-form-container">
+                        <form class="order-form" id="orderForm" action="mailto:bouakrifkhalil805@gmail.com"
+                            method="post" enctype="text/plain">
+                            <div class="form-group" data-aos="fade-right" data-aos-duration="1500">
+                                <label for="firstName">Prénom *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+
+                            <div class="form-group" data-aos="fade-left" data-aos-duration="1500">
+                                <label for="lastName">Nom *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+
+                            <div class="form-group" data-aos="fade-right" data-aos-duration="1500">
+                                <label for="phone">Numéro de téléphone *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+213 5XX XXX XXX" required>
+                            </div>
+
+
+
+                            <div class="form-group" data-aos="fade-left" data-aos-duration="1500">
+                                <label>Mode de livraison *</label>
+                                <div class="delivery-mode-container">
+                                    <div class="delivery-mode-options">
+                                        <label class="delivery-mode-option">
+                                            <input type="radio" name="deliveryMode" value="home" checked>
+                                            <span class="mode-text">
+                                                <i class="fas fa-home"></i>
+                                                <div class="mode-info">
+                                                    <span class="mode-title">Livraison à domicile</span>
+                                                    
+                                                </div>
+                                            </span>
+                                        </label>
+                                        <label class="delivery-mode-option">
+                                            <input type="radio" name="deliveryMode" value="office">
+                                            <span class="mode-text">
+                                                <i class="fas fa-building"></i>
+                                                <div class="mode-info">
+                                                    <span class="mode-title">livraison au bureau</span>
+                                                    
+                                                </div>
+                                            </span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group" data-aos="fade-left" data-aos-duration="1500">
+                                <label for="wilaya">Wilaya *</label>
+                                <div class="wilaya-container">
+                                    <select id="wilaya" name="wilaya" required>
+                                        <option value="">Sélectionnez votre wilaya</option>
+                                    <option value="01">01 - Adrar</option>
+                                    <option value="02">02 - Chlef</option>
+                                    <option value="03">03 - Laghouat</option>
+                                    <option value="04">04 - Oum El Bouaghi</option>
+                                    <option value="05">05 - Batna</option>
+                                    <option value="06">06 - Béjaïa</option>
+                                    <option value="07">07 - Biskra</option>
+                                    <option value="08">08 - Béchar</option>
+                                    <option value="09">09 - Blida</option>
+                                    <option value="10">10 - Bouira</option>
+                                    <option value="11">11 - Tamanrasset</option>
+                                    <option value="12">12 - Tébessa</option>
+                                    <option value="13">13 - Tlemcen</option>
+                                    <option value="14">14 - Tiaret</option>
+                                    <option value="15">15 - Tizi Ouzou</option>
+                                    <option value="16">16 - Alger</option>
+                                    <option value="17">17 - Djelfa</option>
+                                    <option value="18">18 - Jijel</option>
+                                    <option value="19">19 - Sétif</option>
+                                    <option value="20">20 - Saïda</option>
+                                    <option value="21">21 - Skikda</option>
+                                    <option value="22">22 - Sidi Bel Abbès</option>
+                                    <option value="23">23 - Annaba</option>
+                                    <option value="24">24 - Guelma</option>
+                                    <option value="25">25 - Constantine</option>
+                                    <option value="26">26 - Médéa</option>
+                                    <option value="27">27 - Mostaganem</option>
+                                    <option value="28">28 - M'Sila</option>
+                                    <option value="29">29 - Mascara</option>
+                                    <option value="30">30 - Ouargla</option>
+                                    <option value="31">31 - Oran</option>
+                                    <option value="32">32 - El Bayadh</option>
+                                    <option value="33">33 - Illizi</option>
+                                    <option value="34">34 - Bordj Bou Arreridj</option>
+                                    <option value="35">35 - Boumerdès</option>
+                                    <option value="36">36 - El Tarf</option>
+                                    <option value="37">37 - Tindouf</option>
+                                    <option value="38">38 - Tissemsilt</option>
+                                    <option value="39">39 - El Oued</option>
+                                    <option value="40">40 - Khenchela</option>
+                                    <option value="41">41 - Souk Ahras</option>
+                                    <option value="42">42 - Tipaza</option>
+                                    <option value="43">43 - Mila</option>
+                                    <option value="44">44 - Aïn Defla</option>
+                                    <option value="45">45 - Naâma</option>
+                                    <option value="46">46 - Aïn Témouchent</option>
+                                    <option value="47">47 - Ghardaïa</option>
+                                    <option value="48">48 - Relizane</option>
+                                    <option value="49">49 - El M'Ghair</option>
+                                    <option value="50">50 - El Meniaa</option>
+                                    <option value="51">51 - Ouled Djellal</option>
+                                    <option value="52">52 - Bordj Badji Mokhtar</option>
+                                    <option value="53">53 - Béni Abbès</option>
+                                    <option value="54">54 - Timimoun</option>
+                                    <option value="55">55 - Touggourt</option>
+                                    <option value="56">56 - Djanet</option>
+                                    <option value="57">57 - In Salah</option>
+                                    <option value="58">58 - In Guezzam</option>
+                                    </select>
+                                    <div class="delivery-price-input">
+                                        <label for="deliveryPrice" id="deliveryPriceLabel">Frais de livraison:</label>
+                                        <input type="text" id="deliveryPrice" name="deliveryPrice" readonly value="0 DA">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="delivery-info" id="deliveryInfo" style="display: none;" data-aos="fade-up" data-aos-duration="1500">
+                                <div class="delivery-price-display">
+                                    <i class="fas fa-truck"></i>
+                                    <span class="delivery-label">Frais de livraison:</span>
+                                    <span class="delivery-price" id="deliveryPriceDisplay">0 DA</span>
+                                </div>
+                            </div>
+
+                            <input type="hidden" id="orderSummary" name="orderSummary" value="" >
+                            <input type="hidden" id="orderTotal" name="orderTotal" value="">
+
+                            <div class="submit-options">
+                                <button type="button" class="submit-order-btn whatsapp-btn" id="whatsappSubmit" data-aos="zoom-in-up" data-aos-duration="1500">
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span>Envoyer via WhatsApp</span>
+                                </button>
+
+                                <button type="button" class="submit-order-btn email-btn" id="emailSubmit" data-aos="zoom-in-up" data-aos-duration="1500">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Envoyer par Email</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Votre Panier</h3>
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart">
+            <i class="fas fa-shopping-cart"></i>
+                    <p>Votre panier est vide</p>
+        </div>
+    </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total: <strong id="cartTotal">€0.00</strong></span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">
+                    <i class="fas fa-credit-card"></i>
+
+                </button>
+            </div>
+        </div>
+            </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Chargement...</p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        setTimeout(() => {
+            AOS.init({
+                easing: 'ease-in-out'
+
+            });
+        });
+    </script>
+</body>
+
+</html>
